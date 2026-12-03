@@ -1,0 +1,8 @@
+work/
+*.wlf
+*.vcd
+*.ucdb
+*.log
+transcript
+results/waveforms/*
+!results/waveforms/.gitkeep

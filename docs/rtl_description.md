@@ -1,0 +1,2 @@
+# RTL description
+Expected architecture (not inspected): dual-clock storage, binary address pointers, Gray-coded pointers crossing through synchronizers, local flag and fill-count logic, registered read data and sticky error logic. The supplied TB selects standard read mode (FWFT_MODE=0) and behavioral synchronization (USE_LIBRARY_SYNC=0). Original RTL is required to confirm implementation, module hierarchy and reset behavior.

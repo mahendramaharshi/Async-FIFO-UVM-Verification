@@ -1,0 +1,4 @@
+# Testbench architecture
+Each domain has a sequencer, driver and monitor. Sequences generate transactions; drivers drive clocking blocks; monitors publish requests to the scoreboard and coverage collector. The scoreboard pushes accepted writes into shadow_q and compares accepted read data against the oldest entry. The environment connects analysis ports. Tests start write/read sequences concurrently. The top creates clocks, interface, DUT and configuration database entries.
+
+The interface is compiled before the TB package. Class files are included by the package and must not be compiled separately. Concrete test wrappers are inside the package. The original read monitor waits an extra read clock for registered data; this can miss consecutive requests and delay queue updates. The count-stability assertions can warn when synchronized remote pointers change.
